@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Export Report</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background:#e2e8f0;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:#0f172a;
+        }
+
+        .box{
+            width:420px;
+            background:white;
+            padding:35px;
+            border-radius:24px;
+            border:1px solid #cbd5e1;
+            box-shadow:0 8px 24px rgba(15, 23, 42, 0.08);
+        }
+
+        h1{
+            margin-bottom:25px;
+            font-size:30px;
+        }
+
+        p{
+            color:#64748b;
+            margin-bottom:20px;
+            font-size:14px;
+        }
+
+        label{
+            display:block;
+            margin-top:18px;
+            margin-bottom:8px;
+            color:#334155;
+            font-weight:500;
+        }
+
+        select{
+            width:100%;
+            padding:14px;
+            border:1px solid #cbd5e1;
+            border-radius:12px;
+            background:#f8fafc;
+            color:#0f172a;
+            font-size:15px;
+            outline:none;
+        }
+
+        button{
+            width:100%;
+            margin-top:28px;
+            padding:14px;
+            border:none;
+            border-radius:14px;
+            background:linear-gradient(135deg, #2563eb, #1d4ed8);
+            color:white;
+            font-size:15px;
+            font-weight:600;
+            cursor:pointer;
+            transition:0.3s;
+            box-shadow:0 10px 20px rgba(37, 99, 235, 0.18);
+        }
+
+        button:hover{
+            transform:translateY(-2px);
+        }
+
+        .back{
+            margin-top:18px;
+            text-align:center;
+        }
+
+        .back a{
+            text-decoration:none;
+            color:#2563eb;
+            font-size:14px;
+            font-weight:500;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="box">
+
+        <h1>📊 Export Report</h1>
+
+        <p>
+           Unduh laporan kehadiran berdasarkan bulan atau ringkasan tahunan.
+        </p>
+
+        <form action="/export-excel">
+
+            <label>
+                Report Type
+            </label>
+
+            <select name="type">
+
+                <option value="monthly">
+                    Monthly Report
+                </option>
+
+                <option value="yearly">
+                    Yearly Report
+                </option>
+
+            </select>
+
+            <label>
+                Month
+            </label>
+
+            <select name="month">
+
+                <option value="01">January</option>
+                <option value="02">February</option>
+                <option value="03">March</option>
+                <option value="04">April</option>
+                <option value="05">May</option>
+                <option value="06">June</option>
+                <option value="07">July</option>
+                <option value="08">August</option>
+                <option value="09">September</option>
+                <option value="10">October</option>
+                <option value="11">November</option>
+                <option value="12">December</option>
+
+            </select>
+
+            <label>
+                Year
+            </label>
+
+            <select name="year">
+
+                <option value="2025">2025</option>
+                <option value="2026">2026</option>
+                <option value="2027">2027</option>
+
+            </select>
+
+            <button type="submit">
+                Download Excel
+            </button>
+
+        </form>
+
+        <div class="back">
+
+            <a href="/">
+                ← Back to Dashboard
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
